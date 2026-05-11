@@ -85,3 +85,44 @@ Alzheimer's Gene Analysis.ipynb
 # 2. Mount Google Drive (first time only)
 from google.colab import drive
 drive.mount('/content/drive')
+
+All files are saved in Alzheimer_Project/ folder in Google Drive.
+
+Folder Structure
+textAlzheimer_Project/
+├── notebooks/
+│   └── alzheimers_gene_analysis.ipynb
+├── data/
+├── results/
+│   ├── top_biomarkers.csv
+│   └── top_biomarkers_annotated.csv
+├── models/
+│   └── random_forest_model.pkl
+├── figures/
+│   ├── pca_plot.png
+│   └── confusion_matrix.png
+└── README.md
+
+Future Improvements (Optional)
+
+Try XGBoost / SVM
+Implement SHAP explainability
+Pathway enrichment analysis (KEGG / Reactome)
+Build interactive Gradio / Streamlit app
+Test on other GEO datasets (e.g., GSE36980, GSE5281)
+
+
+Conclusion
+This project demonstrates that gene expression profiles from brain tissue can perfectly distinguish Alzheimer's patients from healthy controls using machine learning. The identified genes provide valuable insights into the molecular mechanisms of neuronal degeneration in Alzheimer's disease.
+Interdisciplinary Value: Combines Bioinformatics, Machine Learning, and Neuroscience.
+
+References
+
+GSE48350 - NCBI Gene Expression Omnibus
+Scikit-learn documentation
+Literature on Alzheimer's disease transcriptomics
+
+
+
+Author : "SAIRA AKRAM"
+MAY 11, 2026 
