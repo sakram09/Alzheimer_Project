@@ -1,0 +1,38 @@
+Project Summary
+Machine Learning Analysis of Gene Expression Data to Understand Neuronal Degeneration in Alzheimer’s Disease
+Student Name: Saira Akram Mughal 
+Date: May 11, 2026
+
+
+Overarching Research Goal
+The long-term goal of my research interest is to understand why brain cells (neurons) die prematurely in aging humans, leading to Alzheimer’s disease, and to contribute toward strategies that can prevent, delay, or cure this devastating condition.
+The Problem
+Alzheimer’s disease is characterized by progressive neuronal death, particularly in memory-related brain regions. Despite decades of research, the exact molecular mechanisms driving this premature cell death remain incompletely understood. Traditional methods make it difficult to identify which genes and biological pathways are most critically involved in the disease process across many patients.
+What We Did in This Project
+I performed a bioinformatics and machine learning analysis on a real human brain gene expression dataset (GSE48350 from NCBI GEO), containing 253 brain tissue samples (173 Alzheimer’s disease and 80 healthy controls) and measuring the activity of over 54,000 genes.
+Key Steps Completed:
+
+Loaded and preprocessed large-scale gene expression data from Alzheimer’s patients and healthy individuals.
+Performed data cleaning, normalization, and exploratory analysis.
+Applied statistical feature selection to identify the most relevant genes.
+Trained a Random Forest machine learning model to classify healthy vs. Alzheimer’s samples.
+Identified the top genes (potential biomarkers) that most strongly distinguish Alzheimer’s from healthy brain tissue.
+Visualized the results using PCA plots and feature importance graphs.
+
+Main Results
+
+The machine learning model achieved 100% classification accuracy on the test set (also 100% in 5-fold cross-validation).
+We successfully identified a set of genes whose expression patterns strongly separate healthy and diseased samples.
+
+How This Project Helps Solve the Bigger Problem
+This analysis provides a data-driven way to pinpoint genes and pathways most associated with neuronal degeneration in Alzheimer’s disease. By highlighting specific genes that are consistently dysregulated in patients, the project contributes to:
+
+Better understanding of the molecular causes of premature brain cell death.
+Discovery of potential biomarkers for early detection.
+Generation of new biological hypotheses that can guide future experimental research (e.g., drug targeting, gene therapy, or preventive interventions).
+
+Significance
+This mini-project demonstrates how combining machine learning with gene expression analysis can accelerate the discovery of disease mechanisms — an important step toward developing effective strategies to protect neurons, slow disease progression, and ultimately find a cure for Alzheimer’s disease.
+Tools Used: Python, Scikit-learn, Pandas, GEOparse, Google Colab
+Dataset: GSE48350 (Human brain, Affymetrix microarray)
+I am excited to discuss the biological interpretation of the top genes and possible next steps (such as pathway analysis or validation on other datasets).
